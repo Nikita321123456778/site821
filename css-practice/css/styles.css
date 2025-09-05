@@ -1,0 +1,34 @@
+.asd_asd  {
+  font-family: "Henny Penny", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(184, 72, 159);
+}
+body
+{
+    background-image: url("file:///C:/Users/MIXPC/Downloads/welc%20(1).gif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center 0px;
+}
+a
+{
+  color: #91258b;
+  text-decoration: none;
+  transition: color 0.8s ease;
+}
+a:hover {
+  color: #ff1313; 
+  text-decoration: underline; 
+}
+a:active
+{
+  color: #ff0000;
+}
+.text_center {
+   text-align: center;
+    display: block; /* ВАЖНО: делаем ссылку блочным элементом */
+    margin: 50px auto; /* Отступ сверху и центрирование */
+    font-size: 300px; /* Можно увеличить размер шрифта */
+    padding: 100px; /* Добавляем отступы вокруг текста */ 
+}
